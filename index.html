@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Resto App</title>
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="header__bubble">
+        <p class="header__bubble-text">Бесплатная доставка от 1 000 ₽</p>
+        <img
+          src="images/svg/buttons/btn_x-mark.svg"
+          alt="close bubble"
+          class="header__bubble-button"
+          width="24"
+          height="24"
+        />
+      </div>
+
+      <div class="header__container">
+        <div class="header__logo">
+          <a href="#"
+            ><img
+              src="images/svg/logo.svg"
+              alt="restoapp"
+              width="137"
+              height="22"
+          /></a>
+        </div>
+        <nav class="header__nav">
+          <ul class="header-nav__list">
+            <li><a href="#" class="header-nav__link">Меню</a></li>
+            <li><a href="#" class="header-nav__link">Акции</a></li>
+            <li><a href="#" class="header-nav__link">О нас</a></li>
+            <li><a href="#" class="header-nav__link">События</a></li>
+            <li><a href="#" class="header-nav__link">Зоны доставки</a></li>
+          </ul>
+        </nav>
+        <div class="header__right">
+          <address class="header__contacts">
+            <a
+              href="tel:+01234567890"
+              aria-label="Звоните на плюс ноль один два три четыре пять шесть семь восемь девять ноль"
+              class="header-contacts__link"
+              >+0 (123) 456 78-90</a
+            >
+            <p class="header-contacts__info">
+              Прием заказов с <time datetime="10:00">10:00</time> до
+              <time datetime="22:40">22:40</time>
+            </p>
+          </address>
+          <div class="header__buttons">
+            <a href="#" class="header-button__user">
+              <img
+                src="images/svg/buttons/btn_leading.svg"
+                alt="Кнопка личного кабинета"
+                width="56"
+                height="48"
+              />
+            </a>
+            <a href="#" class="header-button__basket">
+              <img
+                src="images/svg/buttons/btn_backet.svg"
+                alt="Кнопка корзины"
+                width="56"
+                height="48"
+              />
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="section">
+        <h2 class="section__title">Меню</h2>
+        <ul class="section__list">
+          <li class="section-menu__item">
+            <a href="#" class="menu__link menu__link--pizza">Пицца</a>
+          </li>
+          <li class="section-menu__item">
+            <a href="#" class="menu__link menu__link--soup">Супы</a>
+          </li>
+          <li class="section-menu__item">
+            <a href="#" class="menu__link menu__link--hot">Горячие блюда</a>
+          </li>
+          <li class="section-menu__item">
+            <a href="#" class="menu__link menu__link--salad">Салаты</a>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2 class="section__title">Новинки</h2>
+        <ul class="section__list">
+          <li class="section-product__item">
+            <article class="product-card">
+              <a href="#" class="product-card__link">
+                <div class="product-card__image-content">
+                  <img
+                    class="product-card__image"
+                    src="./images/new_products/chinese_egg_soup.jpg"
+                    alt="Китайский яичный суп"
+                    width="304"
+                    height="304"
+                  />
+                  <ul class="product-card__badges">
+                    <li
+                      class="product-card__badge product-card__badge--vegan"
+                    ></li>
+                  </ul>
+                </div>
+                <div class="product-card__content">
+                  <h3 class="product-card__title">Китайский яичный суп</h3>
+                  <p class="product-card__description">
+                    Традиционный китайский суп с яйцом и томатами черри
+                  </p>
+                </div>
+              </a>
+              <button class="product-card__button" type="button">350 ₽</button>
+            </article>
+          </li>
+
+          <li class="section-product__item">
+            <article class="product-card">
+              <a href="#" class="product-card__link">
+                <div class="product-card__image-content">
+                  <img
+                    class="product-card__image"
+                    src="./images/new_products/paella.jpg"
+                    alt="Паэлья"
+                    width="304"
+                    height="304"
+                  />
+                  <ul class="product-card__badges">
+                    <li
+                      class="product-card__badge product-card__badge--vegan"
+                    ></li>
+                  </ul>
+                </div>
+                <div class="product-card__content">
+                  <h3 class="product-card__title">Паэлья</h3>
+                  <p class="product-card__description">
+                    Традиционное испанское блюдо — рис, колбаски чоризо, куриное
+                    бедро, кальмар, кукуруза, горошек, специи
+                  </p>
+                </div>
+              </a>
+              <button class="product-card__button" type="button">660 ₽</button>
+            </article>
+          </li>
+
+          <li class="section-product__item">
+            <article class="product-card">
+              <a href="#" class="product-card__link">
+                <img
+                  class="product-card__image"
+                  src="./images/new_products/beef_bourguignon.jpg"
+                  alt="Биф Бургеньон"
+                  width="304"
+                  height="304"
+                />
+                <div class="product-card__content">
+                  <h3 class="product-card__title">Биф Бургеньон</h3>
+                  <p class="product-card__description">
+                    Блюдо французской кухни — тушёные кусочки говядины
+                    с картофелем и болгарским перцем
+                  </p>
+                </div>
+              </a>
+              <button class="product-card__button" type="button">630 ₽</button>
+            </article>
+          </li>
+
+          <li class="section-product__item">
+            <article class="product-card">
+              <a href="#" class="product-card__link">
+                <div class="product-card__image-content">
+                  <img
+                    class="product-card__image"
+                    src="./images/new_products/broken_cucumbers.jpg"
+                    alt="Битые огурцы"
+                    width="304"
+                    height="304"
+                  />
+                  <ul class="product-card__badges">
+                    <li
+                      class="product-card__badge product-card__badge--vegan"
+                    ></li>
+                  </ul>
+                </div>
+                <div class="product-card__content">
+                  <h3 class="product-card__title">Битые огурцы</h3>
+                  <p class="product-card__description">
+                    Салат из свежих битых огурцов с уйгурским соусом, кешью
+                    и кунжутом
+                  </p>
+                </div>
+              </a>
+              <button class="product-card__button" type="button">320 ₽</button>
+            </article>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2 class="section__title">Популярное</h2>
+        <ul class="section__list">
+          <li class="product__item">
+            <article class="product-card">
+              <a href="#" class="product-card__link">
+                <div class="product-card__image-content">
+                  <img
+                    class="product-card__image"
+                    src="./images/popular_products/pepperoni.jpg"
+                    alt="Пепперони"
+                    width="304"
+                    height="304"
+                  />
+                </div>
+                <div class="product-card__content">
+                  <h3 class="product-card__title">Пепперони</h3>
+                  <p class="product-card__description">
+                    Просто и вкусно - томатная основа маринара, колбаски
+                    пепперони и сыр моцарелла
+                  </p>
+                </div>
+              </a>
+              <button class="product-card__button" type="button">660 ₽</button>
+            </article>
+          </li>
+
+          <li class="product__item">
+            <article class="product-card">
+              <a href="#" class="product-card__link">
+                <div class="product-card__image-content">
+                  <img
+                    class="product-card__image"
+                    src="./images/popular_products/gorgonzola_pear.jpg"
+                    alt="Груша Горгонзола"
+                    width="304"
+                    height="304"
+                  />
+                  <ul class="product-card__badges">
+                    <li
+                      class="product-card__badge product-card__badge--vegan"
+                    ></li>
+                  </ul>
+                </div>
+                <div class="product-card__content">
+                  <h3 class="product-card__title">Груша Горгонзола</h3>
+                  <p class="product-card__description">
+                    Нежная пицца на основе сливочного соуса с сыром горгондзола,
+                    грушей, медом и кедровыми орехами
+                  </p>
+                </div>
+              </a>
+              <button class="product-card__button" type="button">780 ₽</button>
+            </article>
+          </li>
+
+          <li class="product__item">
+            <article class="product-card">
+              <a href="#" class="product-card__link">
+                <img
+                  class="product-card__image"
+                  src="./images/popular_products/pho_bo.jpg"
+                  alt="Фо Бо"
+                  width="304"
+                  height="304"
+                />
+                <div class="product-card__content">
+                  <h3 class="product-card__title">Фо Бо</h3>
+                  <p class="product-card__description">
+                    Вьетнамский суп с рисовой лапшой, в котором используется
+                    говядина, свежая зелень и ростки сои. Подают с добавками,
+                    такими как мята, долька лайма, острый соус шрирача,
+                    азиатский уксус и лаоганма
+                  </p>
+                </div>
+              </a>
+              <button class="product-card__button" type="button">490 ₽</button>
+            </article>
+          </li>
+
+          <li class="product__item">
+            <article class="product-card">
+              <a href="#" class="product-card__link">
+                <div class="product-card__image-content">
+                  <img
+                    class="product-card__image"
+                    src="./images/popular_products/tom_yam_with_seafood.jpg"
+                    alt="Том Ям с морепродуктами"
+                    width="304"
+                    height="304"
+                  />
+                  <ul class="product-card__badges">
+                    <li
+                      class="product-card__badge product-card__badge--sharp"
+                    ></li>
+                    <li
+                      class="product-card__badge product-card__badge--seafood"
+                    ></li>
+                  </ul>
+                </div>
+                <div class="product-card__content">
+                  <h3 class="product-card__title">Том Ям с морепродуктами</h3>
+                  <p class="product-card__description">
+                    Традиционный тайский суп, на основе кокосового молока и
+                    сливок, с добавлением креветок, кальмаров, грибов шиитаке и
+                    шампиньонов, помидоров черри и свежей зелени. Подается с
+                    паровым тайским рисом
+                  </p>
+                </div>
+              </a>
+              <button class="product-card__button" type="button">590 ₽</button>
+            </article>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2 class="section__title">Акции</h2>
+        <ul class="section__list">
+          <li class="stock__item">
+            <article class="stock-card">
+              <a href="#" class="stock__link stock__link--platina">
+                Статус «Platina» привилегированным клиентам
+                <ul class="card__tags card__tags--left">
+                  <li class="card__tag card__tag--left">Скидка 10%</li>
+                </ul>
+              </a>
+            </article>
+          </li>
+          <li class="stock__item">
+            <article class="stock-card">
+              <a href="#" class="stock__link stock__link--discount">
+                Скидка на все покупки при регистрации
+                <ul class="card__tags card__tags--left">
+                  <li class="card__tag card__tag--left">Скидка 5%</li>
+                </ul>
+              </a>
+            </article>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2 class="section__title">События</h2>
+        <ul class="section__list">
+          <li class="event__item">
+            <article class="event-card">
+              <a href="#" class="event__link event__link--stand-up">
+                Первый в этом году Stand-Up
+                <ul class="card__tags card__tags--left">
+                  <li class="card__tag card__tag--left">27 января</li>
+                  <li class="card__tag card__tag--left">В 21:00</li>
+                </ul>
+                <ul class="card__tags card__tags--right">
+                  <li class="card__tag card__tag--right">Скоро</li>
+                </ul>
+              </a>
+            </article>
+          </li>
+          <li class="event__item">
+            <article class="event-card">
+              <a href="#" class="event__link event__link--birthday">
+                День рождения в «Гастроцех»
+                <ul class="card__tags card__tags--left">
+                  <li class="card__tag card__tag--left">21 января</li>
+                  <li class="card__tag card__tag--left">Скидка 20%</li>
+                </ul>
+                <ul class="card__tags card__tags--right">
+                  <li class="card__tag card__tag--right-grey">Завершено</li>
+                </ul>
+              </a>
+            </article>
+          </li>
+        </ul>
+        <button type="button" class="event__button">Все события</button>
+      </section>
+
+      <section class="section">
+        <h2 class="section__title">Наши заведения</h2>
+        <ul class="section__list">
+          <li class="about-us__item">
+            <article class="about-us-card">
+              <a href="#" class="about-us__link about-us__link--cafe">
+                Фудкорт — Кафе «Гастроцех»
+                <ul class="card__tags card__tags--left">
+                  <li class="card__tag card__tag--left">
+                    Открыт еще 1 ч 20 мин
+                  </li>
+                  <li class="card__tag card__tag--left">с 10:00 до 23:00</li>
+                </ul>
+                <ul class="card__tags card__tags--right">
+                  <li class="card__tag card__tag--right">Открыт</li>
+                </ul>
+              </a>
+            </article>
+          </li>
+          <li class="about-us__item">
+            <article class="about-us-card">
+              <a href="#" class="about-us__link about-us__link--pizza">
+                «Гастроцех» Пицца
+                <ul class="card__tags card__tags--left">
+                  <li class="card__tag card__tag--left">
+                    Открыт еще 1 ч 20 мин
+                  </li>
+                  <li class="card__tag card__tag--left">с 10:00 до 23:00</li>
+                </ul>
+                <ul class="card__tags card__tags--right">
+                  <li class="card__tag card__tag--right">Открыт</li>
+                </ul>
+              </a>
+            </article>
+          </li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>
